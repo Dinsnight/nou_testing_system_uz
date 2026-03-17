@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тест ноу</title>
+    <link rel="stylesheet" href="main.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <nav class=" bg-dark ">
+        <div class="container-fluid ">
+          <h1 class="text-center text-light">НОУ Mehnat t'alimi</h1>
+        </div>
+      </nav>
+    <div class="accordion" id="accordionExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseOne"
+            aria-expanded="true"
+            aria-controls="collapseOne"
+          >
+          Тест по профессии «ЭЛЕКТРОПОГРУЗЧИК» 
+          </button>
+        </h2>
+        <div
+          id="collapseOne"
+          class="accordion-collapse collapse show"
+          data-bs-parent="#accordionExample"
+        >
+          <div class="accordion-body">
+            <div class="container">
+              <form id="quiz-form">
+                <div class="question">
+                  <p>
+                    1.КАКИЕ СУЩЕСТВУЮТ ОГРАНИЧЕНИЯ ПО ВОЗРАСТУ ПРИ ПРИЕМЕ НА РАБОТУ ВОДИТЕЛЯ ЭЛЕКТРОПОГРУЗЧИКА? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q1" value="wrong" />Не моложе 16 лет.</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q1" value="correct" />Не моложе 18 лет</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q1" value="wrong" />Не моложе 20 лет.</label
+                  ><br />
+                  <label
+                  ><input type="radio" name="q1" value="wrong" />Не моложе 18 лет, а в исключительных случаях, по согласованию с профсоюзным комитетом, с 17 лет.</label
+                ><br />
+                </div>
+                <!--Q2-->
+                <div class="question">
+                  <p>
+                    2.ДОЛЖЕН ЛИ ЭЛЕКТРОПОГРУЗЧИК С ВЫСОТОЙ ПОДЪЕМА ГРУЗА БОЛЕЕ 2 М БЫТЬ ОБОРУДОВАН ОГРАЖДЕНИЕМ НАД ГОЛОВОЙ ВОДИТЕЛЯ? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q2" value="correct" />Да</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q2" value="wrong" />Нет</label
+                  ><br />
+                </div>
+                <!--Q3-->
+                <div class="question">
+                  <p>
+                    3.ДОПУСКАЕТСЯ ЛИ ПРИМЕНЕНИЕ НА ПОСТУ ТЕХНИЧЕСКОГО ОБСЛУЖИВАНИЯ
+                     И РЕМОНТА ЭЛЕКТРОПОГРУЗЧИКА ЛЕГКОВОСПЛАМЕНЯЮЩИХСЯ ЖИДКОСТЕЙ (БЕНЗИНА,
+                      РАСТВОРИТЕЛЕЙ И ДР.) ДЛЯ ПРОМЫВКИ АГРЕГАТОВ И ДЕТАЛЕЙ? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q3" value="wrong" />Да, допускается</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q3" value="correct" />Нет, не допускается</label
+                  ><br />
+                </div>
+                <!--Q4-->
+                <div class="question">
+                  <p>
+                    4.КАК СЛЕДУЕТ ВЕСТИ НАКАЧКУ ШИН? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q4" value="wrong" />Накачку шин следует вести до давления, предписываемого соответствующей инструкцией.</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q4" value="correct" />Накачку шин следует вести в два этапа: вначале
+                     до давления 0,05 МПа (0,5 кгс/см(2)) с проверкой положения замочного кольца, а затем до давления, 
+                    предписываемого соответствующей инструкцией. </label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q4" value="wrong" />Любым из вышеперечисленных способов, по усмотрению работника.</label
+                  ><br />
+                </div>
+                <!--Q5-->
+                <div class="question">
+                  <p>
+                    5.КАК ДОЛЖНА ОПЛАЧИВАТЬСЯ СВЕРХУРОЧНАЯ РАБОТА ВОДИТЕЛЯ ЭЛЕКТРОПОГРУЗЧИКА? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q5" value="wrong" />Не менее чем в полуторном размере.</label
+                  ><br />
+                  <label
+                    ><input
+                      type="radio"
+                      name="q5"
+                      value="wrong"
+                    />Не менее чем в двойном размере</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q5" value="correct" />Не менее чем в полуторном размере за первые два часа работы и не менее чем в двойном размере за последующие часы. </label
+                  ><br />
+                </div>
+                <!--Q6-->
+                <div class="question">
+                  <p>
+                    6.ДОЛЖЕН ЛИ ВОДИТЕЛЬ ЭЛЕКТРОПОГРУЗЧИКА ПРОЙТИ ОБУЧЕНИЕ ПО ОХРАНЕ ТРУДА И ПРОВЕРКУ ЗНАНИЙ ТРЕБОВАНИЙ ОХРАНЫ ТРУДА?
+                  </p>
+                  <label
+                    ><input type="radio" name="q6" value="correct" />Да, должен</label
+                  ><br />
+                  <label
+                    ><input
+                      type="radio"
+                      name="q6"
+                      value="wrong"
+                    />Нет, не должен</label
+                  ><br />
+                </div>
+                <!--Q7-->
+                <div class="question">
+                  <p>7.КАКОЙ ЭЛЕКТРОПОГРУЗЧИК ОБОРУДУЕТСЯ ОГРАЖДЕНИЕМ НАД ГОЛОВОЙ ВОДИТЕЛЯ? </p>
+                  <label
+                    ><input type="radio" name="q7" value="wrong" />Электропогрузчик с высотой подъема груза более 1 м</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q7" value="wrong" />Электропогрузчик с высотой подъема груза более 1,5 м</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q7" value="correct" />Электропогрузчик с высотой подъема груза более 2 м</label
+                  ><br />
+                </div>
+                <!--Q8-->
+                <div class="question">
+                  <p>
+                    8.ДОПУСКАЕТСЯ ЛИ ХРАНЕНИЕ НА ПОСТУ ТЕХНИЧЕСКОГО ОБСЛУЖИВАНИЯ 
+                    И РЕМОНТА ЭЛЕКТРОПОГРУЗЧИКА ЛЕГКОВОСПЛАМЕНЯЮЩИХСЯ ЖИДКОСТЕЙ, 
+                    ГОРЮЧИХ МАТЕРИАЛОВ, КИСЛОТ, КРАСОК, КАРБИДА КАЛЬЦИЯ И Т.П.? 
+                  </p>
+                  <label
+                    ><input
+                      type="radio"
+                      name="q8"
+                      value="wrong"
+                    />Нет, не допускается</label
+                  ><br />
+                  <label
+                    ><input
+                      type="radio"
+                      name="q8"
+                      value="correct"
+                    />Да, допускается, в количествах, не превышающих сменную потребность</label
+                  ><br />
+                </div>
+                <!--Q9-->
+                <div class="question">
+                  <p>
+                    9.В КАКОМ СЛУЧАЕ МОЖНО ПРОИЗВОДИТЬ ПОДКАЧКУ ШИН БЕЗ ДЕМОНТАЖА? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q9" value="wrong" />Если давление воздуха в них снизилось не более чем на 30 % от нормы и есть уверенность, 
+                    что правильность монтажа не нарушена</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q9" value="correct" />Если давление воздуха в них снизилось не более чем на 40 % от нормы и есть уверенность, 
+                    что правильность монтажа не нарушена</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q9" value="wrong" />Если давление воздуха в них снизилось не более чем на 50 % от нормы и есть уверенность,
+                     что правильность монтажа не нарушена</label
+                  ><br />
+                </div>
+                <!--Q10-->
+                <div class="question">
+                  <p>
+                    10.В КАКОМ СЛУЧАЕ РАБОТОДАТЕЛЬ ОТСТРАНЯЕТ ВОДИТЕЛЯ ЭЛЕКТРОПОГРУЗЧИКА
+                     ОТ РАБОТЫ (НЕ ДОПУСКАЕТ К РАБОТЕ)? 
+                  </p>
+                  <label
+                    ><input type="radio" name="q10" value="wrong" />Только в случае появления водителя электропогрузчика на работе в состоянии алкогольного, наркотического или иного токсического опьянения</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q10" value="wrong" />Только в случае, если водитель электропогрузчика не прошел в установленном порядке обучение и проверку знаний и навыков в области охраны труда</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q10" value="wrong" />Только в случае, если водитель электропогрузчика не прошел в установленном порядке обязательный предварительный или периодический медицинский осмотр</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q10" value="wrong" />В случаях, указанных выше в пунктах 1 и 3</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q10" value="correct" />Во всех вышеперечисленных случаях</label
+                  ><br />
+                </div>
+                <!--Q11-->
+                <div class="question">
+                  <p>
+                    11.В КАКИХ СЛУЧАЯХ ДОЛЖНЫ ПРИМЕНЯТЬСЯ СРЕДСТВА ЗАЩИТЫ РАБОТАЮЩИХ? 
+                  </p>
+                  <label
+                    ><input
+                      type="radio"
+                      name="q11"
+                      value="wrong"
+                    />В случаях, когда безопасность работ не может быть обеспечена конструкцией оборудования, организацией производственных процессов,
+                     архитектурно-планировочными решениями</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q11" value="wrong" />В случаях, когда безопасность работ не может быть обеспечена средствами коллективной защиты</label
+                  ><br />
+                  <label
+                    ><input 
+                    type="radio" 
+                    name="q11" 
+                    value="wrong" />Если не обеспечивается гигиена труда</label
+                  ><br />
+                  <label
+                    ><input 
+                    type="radio" 
+                    name="q11" 
+                    value="wrong" />В случаях, указанных выше в пунктах 1 и 2</label
+                  ><br />
+                  <label
+                    ><input 
+                    type="radio" 
+                    name="q11" 
+                    value="correct" />Во всех вышеперечисленных случаях</label
+                  ><br />
+                </div>
+                <!--Q12-->
+                <div class="question">
+                  <p>
+                    12.КАКИМИ ТОРМОЗАМИ ДОЛЖЕН БЫТЬ ОБОРУДОВАН ЭЛЕКТРОПОГРУЗЧИК?
+                  </p>
+                  <label
+                    ><input
+                      type="radio"
+                      name="q12"
+                      value="wrong"
+                    />Тормозами с ножным управлением</label
+                  ><br />
+                  <label
+                    ><input
+                      type="radio"
+                      name="q12"
+                      value="wrong"
+                    />Тормозами с ручным управлением</label
+                  ><br />
+                  <label
+                    ><input type="radio" name="q12" value="correct" />Тормозами с ручным и ножным управлением</label
+                  ><br />
+                </div>
+                <!--Q13-->
+                <div class="question">
+                    <p>
+                        13.ДОПУСКАЕТСЯ ЛИ ИСПОЛЬЗОВАТЬ ВМЕСТО КОЗЕЛКОВ 
+                        ДЛЯ ПОДСТАВКИ ПОД ВЫВЕШЕННЫЙ ЭЛЕКТРОПОГРУЗЧИК ПОДРУЧНЫЕ 
+                        ПРЕДМЕТЫ (ДИСКИ КОЛЕС, КИРПИЧ И ДР.)?
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q13"
+                        value="wrong"
+                      />Да, допускается, в исключительных случаях</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q13"
+                        value="correct"
+                      />Нет, не допускается</label
+                    ><br />
+                </div>
+                <!--Q14-->
+                <div class="question">
+                    <p>
+                        14.КАКОВЫ ПРАВИЛА ПРИГОТОВЛЕНИЯ КИСЛОТНОГО ЭЛЕКТРОЛИТА? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q14"
+                        value="correct"
+                      />Сначала налить в специальный сосуд дистиллированную воду, 
+                      а затем лить в нее кислоту тонкой струей</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q14"
+                        value="wrong"
+                      />Сначала налить в специальный сосуд кислоту, а затем лить 
+                      в нее тонкой струей дистиллированную воду</label
+                    ><br />
+                </div>
+                <!--Q15-->
+                <div class="question">
+                    <p>
+                        15.В КАКОМ СЛУЧАЕ РАБОТОДАТЕЛЬ МОЖЕТ РАСТОРГНУТЬ 
+                        ТРУДОВОЙ ДОГОВОР С ВОДИТЕЛЕМ ЭЛЕКТРОПОГРУЗЧИКА? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q15"
+                        value="wrong"
+                      />В случае прогула (отсутствия на рабочем месте без уважительных причин более четырех
+                       часов подряд в течение рабочего дня).</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q15"
+                        value="wrong"
+                      />В случае появления на работе в состоянии алкогольного,
+                       наркотического или иного токсического опьянения</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q15" value="wrong" />В случае нарушения работником требований по охране труда, если это нарушение повлекло за собой тяжкие последствия (несчастный случай на производстве, авария, катастрофа) либо заведомо создавало реальную 
+                      угрозу наступления таких последствий</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q15" value="correct" />Во всех вышеперечисленных случаях</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q15" value="wrong" />В случаях, указанных выше в пунктах 1 и 3</label
+                    ><br />
+                </div>
+                <!--Q16-->
+                <div class="question">
+                    <p>
+                        16.РАЗРЕШАЕТСЯ ЛИ ВОДИТЕЛЮ ЭЛЕКТРОПОГРУЗЧИКА РАБОТАТЬ 
+                        В ТЕЧЕНИЕ ДВУХ СМЕН ПОДРЯД? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q16"
+                        value="wrong"
+                      />Да, разрешается, при условии добровольного согласия водителя электропогрузчика
+                      </label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q16"
+                        value="wrong"
+                      />Да, разрешается, при условии, что работа осуществляется по специальному наряду-допуску</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q16" value="wrong" />Да, разрешается, при условии, что работа осуществляется под личным руководством работодателя</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q16" value="correct" />Нет, так как работа в течение двух смен подряд запрещается</label
+                    ><br />
+                </div>
+                <!--Q17-->
+                <div class="question">
+                    <p>
+                        17.ДОЛЖЕН ЛИ ЭЛЕКТРОПОГРУЗЧИК ИМЕТЬ СПЕЦИАЛЬНОЕ УСТРОЙСТВО,
+                         ПРЕДОХРАНЯЮЩЕЕ МЕХАНИЗМ ПОДЪЕМА ОТ ПЕРЕГРУЗКИ? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q17"
+                        value="correct"
+                      />Да</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q17"
+                        value="wrong"
+                      />Нет</label
+                    ><br />
+                </div>
+                <!--Q18-->
+                <div class="question">
+                    <p>
+                        18.ДОПУСКАЕТСЯ ЛИ ВЫПОЛНЯТЬ КАКИЕ-ЛИБО РАБОТЫ НА ЭЛЕКТРОПОГРУЗЧИКЕ, ВЫВЕШЕННОМ ТОЛЬКО НА ДОМКРАТЕ,
+                         БЕЗ УСТАНОВКИ СТАЦИОНАРНЫХ УПОРОВ?
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q18"
+                        value="wrong"
+                      />Да, допускается</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q18"
+                        value="correct"
+                      />Нет, не допускается</label
+                    ><br />
+                </div>
+                <!--Q19-->
+                <div class="question">
+                    <p>
+                        19.МОЖНО ЛИ ПРИСОЕДИНЯТЬ АККУМУЛЯТОРНЫЕ БАТАРЕИ К ЗАРЯДНОМУ
+                         УСТРОЙСТВУ И ОТСОЕДИНЯТЬ ИХ ПРИ ВКЛЮЧЕННОМ ЗАРЯДНОМ ОБОРУДОВАНИИ? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q19"
+                        value="wrong"
+                      />Да, можно</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q19"
+                        value="correct"
+                      />Нет, нельзя</label
+                    ><br />
+                </div>
+                <!--Q20-->
+                <div class="question">
+                    <p>
+                        20.ЧТО НЕОБХОДИМО ПРЕДПРИНЯТЬ ПРИ ПОПАДАНИИ КИСЛОТЫ, ЩЕЛОЧИ ИЛИ ЭЛЕКТРОЛИТА В ГЛАЗА? 
+                    </p>
+                    <label
+                      ><input
+                        type="radio"
+                        name="q20"
+                        value="wrong"
+                      />Обработать глаз специальной нейтрализующей жидкостью,
+                       затем промыть холодной водой и наложить повязку</label
+                    ><br />
+                    <label
+                      ><input
+                        type="radio"
+                        name="q20"
+                        value="wrong"
+                      />Обработать глаз раствором перекиси водорода, промыть горячей водой,
+                       вызвать скорую медицинскую помощь</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q20" value="correct" />Немедленно промыть глаз струей проточной воды, наложить асептическую повязку,
+                       получить срочную консультацию окулиста</label
+                    ><br />
+                    <label
+                      ><input type="radio" name="q20" value="wrong" />Допускается любой из вышеперечисленных вариантов оказания
+                       первой помощи по усмотрению работника</label
+                    ><br />
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+     <button type="submit" class="m-2 btn btn-primary">Проверить ответы / Javoblani tekshirish</button>
+                </form>
+                <div id="result" class="m-2"></div>
+                <div id="correct-answers"></div>
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner shadow">
+                      <div class="carousel-item active">
+                        <img src="./assets/1.jpg" class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="./assets/2.jpg" class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="./assets/3.jpg" class="d-block w-100" alt="...">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                <div class="m-auto text-center  ">
+                    <a href="#" class="text-muted mx-2"><i class="fab fa-telegram"></i></a>
+                </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
